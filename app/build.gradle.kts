@@ -27,7 +27,7 @@ val keystoreProps = Properties().apply {
 }
 
 android {
-    namespace = "com.droid.dolphy.enhanced"
+    namespace = "com.droid.dolphy"
     compileSdk = 36
 
     defaultConfig {
